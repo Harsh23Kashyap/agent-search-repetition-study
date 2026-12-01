@@ -1,0 +1,183 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-main/summary.json": "97863dbd914fecbd80e33f9f99a63ff18234c61ef35222d4e93b2d43469b42bf",
+  "results/extension-main/progress.jsonl": "78682710575ee93f67c631179771a0f17119da1e8effc9c57b5389e90a86d0fe",
+  "private/data/agentic_search_sessions.tsv": "38b5613f4241d19edefc7fb131a4f374fe4d976604ead6189986ab38a430002a",
+  "PROTOCOL.md": "60a12abfc1d0f7ac0202b6596f4d87478552ffbd97f11742ad54a0b50eea41d7"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "data sha256 matches PROTOCOL.md",
+   "ok": true,
+   "detail": "38b5613f4241d19edefc7fb131a4f374fe4d976604ead6189986ab38a430002a"
+  },
+  {
+   "name": "sealed files unchanged",
+   "ok": true,
+   "detail": "7 of 7 match"
+  },
+  {
+   "name": "total rows",
+   "ok": true,
+   "detail": "14343494 vs 14343494"
+  },
+  {
+   "name": "total sessions",
+   "ok": true,
+   "detail": "3988662 vs 3988662"
+  },
+  {
+   "name": "length-10 sessions in buckets 1-38 with exactly 10 rows",
+   "ok": true,
+   "detail": "24512 of 24512 declared length-10 sessions"
+  },
+  {
+   "name": "progress loaded rows = 10 x cohort",
+   "ok": true,
+   "detail": "245120 vs 245120"
+  },
+  {
+   "name": "precision floors (sessions >= 24,007, discordant >= 200)",
+   "ok": true,
+   "detail": "24512, 13104"
+  },
+  {
+   "name": "sessions recomputed",
+   "ok": true,
+   "detail": "24512 vs 24512"
+  },
+  {
+   "name": "discordant recomputed",
+   "ok": true,
+   "detail": "13104 vs 13104"
+  },
+  {
+   "name": "primary mean recomputed (exact to 1e-12)",
+   "ok": true,
+   "detail": "-0.03199793298520453 vs -0.03199793298520453"
+  },
+  {
+   "name": "primary ci within 0.1 pp",
+   "ok": true,
+   "detail": "[-0.03702982212793734, -0.026830056026979986] vs [-0.03702982212793734, -0.026830056026979986]"
+  },
+  {
+   "name": "control mean recomputed (exact to 1e-12)",
+   "ok": true,
+   "detail": "-0.0018222367275892081 vs -0.0018222367275892081"
+  },
+  {
+   "name": "control ci within 0.1 pp",
+   "ok": true,
+   "detail": "[-0.006037859007832897, 0.0020812935161009538] vs [-0.006037859007832897, 0.0020812935161009538]"
+  },
+  {
+   "name": "early near pairs",
+   "ok": true,
+   "detail": "28587 vs 28587"
+  },
+  {
+   "name": "late near pairs",
+   "ok": true,
+   "detail": "26234 vs 26234"
+  },
+  {
+   "name": "early exact share",
+   "ok": true,
+   "detail": "0.7537342148529051 vs 0.7537342148529051"
+  },
+  {
+   "name": "late exact share",
+   "ok": true,
+   "detail": "0.7305786384081726 vs 0.7305786384081726"
+  },
+  {
+   "name": "identity: mean d = (late - early near pairs) / (3 n)",
+   "ok": true,
+   "detail": "-0.03199793298520453 vs -0.03199793298520453"
+  },
+  {
+   "name": "verdict follows the registered rule from the reported interval",
+   "ok": true,
+   "detail": "opposite vs rule opposite"
+  },
+  {
+   "name": "verdict recomputed",
+   "ok": true,
+   "detail": "opposite vs opposite"
+  },
+  {
+   "name": "margin is the registered 1.0 pp",
+   "ok": true,
+   "detail": "0.01"
+  },
+  {
+   "name": "split: only buckets 1 to 38",
+   "ok": true,
+   "detail": "outside buckets: []"
+  },
+  {
+   "name": "split: every session has exactly 10 rows",
+   "ok": true,
+   "detail": "0 sessions off"
+  },
+  {
+   "name": "ci contains mean",
+   "ok": true,
+   "detail": "{'mean': -0.03199793298520453, 'ci95': [-0.03702982212793734, -0.026830056026979986]}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: reverse query order in one session",
+   "rejected": true
+  },
+  {
+   "name": "score change: primary mean +0.01 pp",
+   "rejected": true
+  },
+  {
+   "name": "count change: late near pairs +1",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one session",
+   "rejected": true
+  },
+  {
+   "name": "membership change: swap a session for a bucket-39 one",
+   "rejected": true
+  },
+  {
+   "name": "label flip: verdict opposite -> supported",
+   "rejected": true
+  },
+  {
+   "name": "interval sign flip",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.03199793298520453,
+  "ci95": [
+   -0.03702982212793734,
+   -0.026830056026979986
+  ],
+  "control_mean": -0.0018222367275892081,
+  "control_ci95": [
+   -0.006037859007832897,
+   0.0020812935161009538
+  ],
+  "sessions": 24512,
+  "discordant_sessions": 13104,
+  "early_near_pairs": 28587,
+  "late_near_pairs": 26234,
+  "early_exact_share": 0.7537342148529051,
+  "late_exact_share": 0.7305786384081726,
+  "verdict": "opposite"
+ },
+ "notes": "Bootstrap reimplemented independently (np.random.default_rng, integer resampling, linear percentiles); bounds compared to 0.1 pp, means and counts exactly.",
+ "seconds": 53.6
+}

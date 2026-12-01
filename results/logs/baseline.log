@@ -1,0 +1,25 @@
+{
+ "rows": 14343494,
+ "sessions": 3988662,
+ "distinct_queries": 6970397,
+ "singleton_distinct_pct": 78.9883,
+ "at_most_3_distinct_pct": 93.5271,
+ "top10_request_pct": 0.3223,
+ "top100_request_pct": 1.0912,
+ "dev_sessions": 39864,
+ "dev_rows": 142200,
+ "dev_session_len_matches_rows_pct": 100.0,
+ "dev_single_query_pct": 47.79,
+ "dev_multi_sessions": 20813,
+ "dev_multi_len_le10_sessions_pct": 90.3906,
+ "dev_multi_len_le10_requests_pct": 62.2604,
+ "dev_intervals": 102336,
+ "dev_negative_intervals": 0,
+ "dev_interval_0_10s_pct": 60.6404,
+ "dev_interval_lt60s_pct": 90.2781,
+ "dev_sessions_k_outside_1_5_10_pct": 8.539,
+ "dev_requests_k_in_1_5_10_pct": 91.8917,
+ "dev_sessions_vary_k_pct": 0.6698,
+ "seconds": 86.2
+}
+baseline_rc=0

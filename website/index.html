@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Does query repetition build up inside agent search sessions?</title>
+  <meta name="description" content="An independent check of Agentic Search in the Wild on its released search logs, with one added question about repetition late in a session.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of Agentic Search in the Wild (Chenyan Xiong's group, Carnegie Mellon University)</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. Check the connection, then try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="q">
+        <div class="lead-text">
+          <h1 id="q">Does query repetition build up inside agent search sessions?</h1>
+          <h2 class="h-small">What the paper showed</h2>
+          <p>Agentic Search in the Wild studies millions of search requests that AI agents sent to a public search API, released as an open log. Among its results, the share of steps that an LLM labels as Repetition rises with the step index when sessions of all lengths are pooled: <span data-claim-value="C12:0"></span> by step <span data-claim-value="C12:1"></span> for Declarative sessions.</p>
+          <h2 class="h-small">In our setup: sessions of exactly ten queries, word overlap only</h2>
+          <p data-claim="C1"></p>
+          <p data-claim="C4"></p>
+          <p class="note">This asks a narrower question than the paper's curve, so the two results can differ without either being wrong. The study section explains the difference in setup.</p>
+          <p><a class="action" href="#reader" id="open-reader">Open the case reader</a></p>
+        </div>
+        <figure class="lead-figure">
+          <figcaption>A saved session from the released log, query by query</figcaption>
+          <div id="mini-ribbon"></div>
+          <p class="mini-legend"><span class="key key-near" aria-hidden="true"></span> near-duplicate pair <span class="key key-plain" aria-hidden="true"></span> new words</p>
+          <ol id="mini-queries" class="mini-queries"></ol>
+        </figure>
+      </section>
+
+      <details id="reader-box" open>
+        <summary><h2 id="reader">Case reader: six released sessions of ten queries</h2></summary>
+        <div class="reader">
+          <p class="muted">Pick a session. Each link between two queries is a pair; a pair is a near-duplicate when the two queries share at least 80 percent of their combined words. Early pairs are the first three, late pairs the last three.</p>
+          <div class="reader-grid">
+            <div class="cases" role="group" aria-label="Sessions" id="cases"></div>
+            <div class="case-view">
+              <div class="controls">
+                <button id="play" type="button">Step through pairs</button>
+                <button id="pause" type="button">Pause</button>
+                <button id="reset" type="button">Show all</button>
+                <span id="playstate" class="muted" aria-live="polite">paused</span>
+              </div>
+              <ol id="ribbon" class="ribbon" aria-label="Queries and pairs in the selected session"></ol>
+              <h3>This session against the cohort of ten-query sessions</h3>
+              <dl id="compare" class="facts"></dl>
+              <p><button id="export" type="button" class="primary">Export case note</button></p>
+              <p class="muted small">The case note is a JSON file with the session's queries, its pair flags and the data hash. <code>website/tools/check_export.py</code> recomputes every flag from the query text and accepts the file only if they agree.</p>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary><h2>The paper's log, recounted from the released file</h2></summary>
+        <div class="body">
+          <p>We downloaded the released log (DeepResearchGym agentic search logs on Hugging Face, CC BY 4.0) and recounted the paper's summary numbers. We did not reproduce the paper's LLM intent and trajectory labels, which are not released.</p>
+          <ul class="claims">
+            <li data-claim="C8"></li>
+            <li data-claim="C9"></li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary><h2>Our extension: late against early repetition in ten-query sessions</h2></summary>
+        <div class="body">
+          <p>We asked whether an agent that gets weak results retries with nearly the same query more often late in a session. The test and its pass rule were written down and sealed before the run.</p>
+          <ul class="claims">
+            <li data-claim="C2"></li>
+            <li data-claim="C3"></li>
+            <li data-claim="C6"></li>
+          </ul>
+          <figure class="chart">
+            <figcaption>Late minus early near-duplicate rate, percentage points, with 95% intervals</figcaption>
+            <div id="chart" class="scroll-region" role="region" aria-label="Measured chart" tabindex="0"></div>
+            <dl id="chart-values" class="facts"></dl>
+          </figure>
+          <h3>Where this falls short</h3>
+          <ul class="claims">
+            <li data-claim="C5"></li>
+            <li data-claim="C7"></li>
+            <li data-claim="C13"></li>
+          </ul>
+          <h3>How this relates to the paper's rising curve</h3>
+          <p data-claim="C12"></p>
+          <p>A falling rate inside sessions of one fixed length and a rising pooled share can both hold if long sessions repeat more overall. We did not test that explanation.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary><h2>Checks on our extension run</h2></summary>
+        <div class="body">
+          <ul class="claims">
+            <li data-claim="C10"></li>
+            <li data-claim="C11"></li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary><h2>Methods and limits</h2></summary>
+        <div class="body">
+          <p>Sessions come from the released log in its own session ids. The cohort is every session with exactly ten queries whose id hashes into buckets one to thirty-eight of one hundred; bucket zero was used for development and the rest are held back. Queries are lowercased and split into word tokens. Each session gives one number, its late near-duplicate rate minus its early rate, and the interval resamples whole sessions.</p>
+          <ul>
+            <li>One session length, one similarity measure and one release of the log.</li>
+            <li>Session boundaries come from the authors' sessionizer, which is not released.</li>
+            <li>Repeating the same need in new words is not counted.</li>
+            <li>The six sessions in the case reader are the first in file order that fit each group; they illustrate the measure and are not a sample.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary><h2>Evidence, sources and licenses</h2></summary>
+        <div class="body">
+          <ul>
+            <li>Paper: Agentic Search in the Wild, arXiv <span class="mono">2601.17617v3</span>, SIGIR <span class="mono">2026</span>.</li>
+            <li id="data-source">Data: <span class="mono" id="source-line"></span></li>
+            <li>Every number on this page is drawn from the study's claims file at build time; the claim ids are listed below.</li>
+            <li>Data hash: <span class="mono" id="data-hash"></span></li>
+            <li>Design checks used unslop by Damir Sokolovsky (CC BY 4.0).</li>
+          </ul>
+          <ul id="claim-index" class="claim-index"></ul>
+        </div>
+      </details>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Agentic Search in the Wild; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

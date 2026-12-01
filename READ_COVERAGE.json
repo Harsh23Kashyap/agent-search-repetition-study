@@ -1,0 +1,98 @@
+{
+  "paper": {
+    "title": "Agentic Search in the Wild: Intents and Trajectory Dynamics from 14M+ Real Search Requests",
+    "version": "arXiv 2601.17617v3",
+    "url": "https://arxiv.org/abs/2601.17617v3",
+    "pdf_sha256": "57fbd626c0ab40e6c50149ee1e7f2db9a2e43615621eeaa872f8b0d89e0aeb3f"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "3 Data and Log Processing",
+    "4 Methodology",
+    "5 Aggregate Session Statistics",
+    "9 Discussion, Implications, and Limitations",
+    "10 Conclusions",
+    "Appendix A Log Sessionization Procedure",
+    "Appendix B Auxiliary Metric Definitions"
+  ],
+  "sections_skimmed": [
+    "2 Related Work",
+    "6 to 8 intent, trajectory and CTAR results (RQ2 to RQ4)",
+    "References",
+    "Appendix prompts and examples"
+  ],
+  "pages_total": 12,
+  "pages_read": 7,
+  "pages_read_list": [
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+  ],
+  "pages_skimmed": 5,
+  "pages_skimmed_list": [
+    2,
+    6,
+    7,
+    11,
+    12
+  ],
+  "reading_method": "LaTeX source bundle for text; page numbers mapped from section headings found with pdftotext per page",
+  "figures_total": 8,
+  "figures_inspected": [
+    "plots/kde_session_len.png (Figure 3 left)",
+    "plots/kde_stepwise_gap.png (Figure 3 right)",
+    "plots/basic_query_freq_spectrum.png (query frequency spectrum, Section 3)"
+  ],
+  "tables_inspected": [
+    "Table 1 log schema",
+    "Table 2 benchmark overlap",
+    "Table 3 session statistics by intent",
+    "Table 4 statistics by trajectory type",
+    "Appendix table of auxiliary metrics"
+  ],
+  "code": {
+    "repo": "none released for the analysis",
+    "commit": "",
+    "license": "",
+    "files_read": []
+  },
+  "data": {
+    "repo": "https://huggingface.co/datasets/cx-cmu/deepresearchgym-agentic-search-logs",
+    "commit": "185a4bfff3532b9f98b2578ba4534f50a37ae17f",
+    "license": "CC BY 4.0",
+    "files_read": [
+      {
+        "path": "README.md",
+        "lines": 50
+      },
+      {
+        "path": "agentic_search_sessions.tsv",
+        "lines": 40
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "Sections 6 to 8 (intent, trajectory, CTAR)",
+      "reason": "depend on LLM labels not in the release and on re-querying the DRGym API; not reproduced at express depth"
+    },
+    {
+      "path": "Figures other than the three inspected",
+      "reason": "belong to results not reproduced"
+    }
+  ],
+  "open_questions": [
+    "Does the released TSV match the paper's 14.44M requests and 3.97M sessions? The card says records were cleaned and the release may be updated.",
+    "The spectrum figure shows roughly 5 million singleton distinct queries; with 38.38% singletons that implies about 14 to 15 million distinct queries, close to the total request count. Check the denominator the paper used once the data is loaded.",
+    "Section 5 says 90% of multi-turn sessions have length at most 10, Section 4 says the 2 to 10 range covers 90.32% of multi-turn traffic; is the 90.32% counted over sessions or over requests?",
+    "Are within-session intervals computed from time_offset differences in whole seconds, as the released integer offsets suggest?",
+    "The 8.36% for K outside {1, 5, 10} is per session in Section 5 and the 91.64% is per request in Section 9; which unit is correct?"
+  ],
+  "figures_note": "8 figure environments in the LaTeX source using 11 image files in plots/"
+}

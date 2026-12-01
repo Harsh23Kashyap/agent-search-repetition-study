@@ -1,0 +1,528 @@
+{
+ "source": "cx-cmu/deepresearchgym-agentic-search-logs@185a4bfff3532b9f98b2578ba4534f50a37ae17f (CC BY 4.0)",
+ "rule": "first sessions in file order with session_len 10, exactly 10 rows, hash bucket 1 to 38",
+ "examples": [
+  {
+   "session_id": "4ed55281c1ca7407",
+   "queries": [
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won Bigg Boss season 5?",
+    "In which production company was Bigg Boss season 5 produced?",
+    "Who won Big Boss Season 5 in Rotuman language?",
+    "Who won the Big Boss Season 5 in Tamil language?",
+    "Who won the Big Boss season 5 in India?",
+    "Who is the Big Boss Winner in Season 5 in the Rotuman language?",
+    "Who won Big Boss Season 5 in Tamil language?"
+   ],
+   "seconds": [
+    0,
+    2,
+    5,
+    32,
+    65,
+    164,
+    169,
+    185,
+    221,
+    285
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.3333,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.2667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.7273,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.7273,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    }
+   ],
+   "early_near": 2,
+   "late_near": 0,
+   "d_pp": -66.67,
+   "group": "fewer late"
+  },
+  {
+   "session_id": "ac813431bc92f339",
+   "queries": [
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birthplace"
+   ],
+   "seconds": [
+    0,
+    1,
+    4,
+    4,
+    111,
+    121,
+    127,
+    128,
+    132,
+    133
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    }
+   ],
+   "early_near": 3,
+   "late_near": 1,
+   "d_pp": -66.67,
+   "group": "fewer late"
+  },
+  {
+   "session_id": "2d3226176dae239e",
+   "queries": [
+    "president of the United States in 1846",
+    "president in 1846",
+    "president in 1846",
+    "president 1846",
+    "president of the United States in 1846",
+    "president 1846",
+    "president of the United States in 1846",
+    "president of the United States in 1846",
+    "president of the united states 1846",
+    "president of the United States in 1846"
+   ],
+   "seconds": [
+    0,
+    10,
+    24,
+    24,
+    25,
+    25,
+    27,
+    27,
+    48,
+    49
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 0.4286,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.8571,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.8571,
+     "near": true,
+     "exact": false
+    }
+   ],
+   "early_near": 1,
+   "late_near": 3,
+   "d_pp": 66.67,
+   "group": "more late"
+  },
+  {
+   "session_id": "3ca3ad58fe0d6e13",
+   "queries": [
+    "team of Sid Smith in NFL",
+    "Sid Smith NFL team",
+    "Sid Smith NFL player profile",
+    "Sid Smith NFL player history",
+    "Sid Smith NFL player history",
+    "Abraham Smith football team city",
+    "Abraham Smith baseball team",
+    "Abraham Smith baseball team city",
+    "Abraham Smith baseball team city",
+    "Abraham Smith football team"
+   ],
+   "seconds": [
+    0,
+    2,
+    4,
+    4,
+    51,
+    102,
+    107,
+    109,
+    121,
+    125
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.1111,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.8,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    }
+   ],
+   "early_near": 0,
+   "late_near": 2,
+   "d_pp": 66.67,
+   "group": "more late"
+  },
+  {
+   "session_id": "ff9e8855050d6831",
+   "queries": [
+    "era of large growth in members for Presbyterian Church in United States",
+    "era of large growth in members for Presbyterian Church in United States",
+    "era of large growth in members for The Presbyterian Church in a specific country",
+    "Second Great Awakening Presbyterian Church growth period",
+    "era of large growth in members for The Presbyterian Church in the United States",
+    "era of large growth in Presbyterian Church membership",
+    "era of large growth in members for The Presbyterian Church in a specific country",
+    "era of large growth in presbyterian church membership",
+    "era of large growth in members for Presbyterian Church in the United States",
+    "era of large growth in members for The Presbyterian Church in United States"
+   ],
+   "seconds": [
+    0,
+    5,
+    10,
+    16,
+    17,
+    23,
+    28,
+    36,
+    54,
+    66
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 0.6,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.1765,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.1875,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    }
+   ],
+   "early_near": 1,
+   "late_near": 1,
+   "d_pp": 0.0,
+   "group": "equal"
+  },
+  {
+   "session_id": "475b868f5b36a052",
+   "queries": [
+    "county of Enterprise Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin"
+   ],
+   "seconds": [
+    0,
+    1,
+    6,
+    8,
+    10,
+    14,
+    14,
+    15,
+    17,
+    19
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 8,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    }
+   ],
+   "early_near": 3,
+   "late_near": 3,
+   "d_pp": 0.0,
+   "group": "equal"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "sessions": 24512,
+ "discordant_sessions": 13104,
+ "primary_late_minus_early": {
+  "mean": -0.03199793298520453,
+  "ci95": [
+   -0.03702982212793734,
+   -0.026830056026979986
+  ]
+ },
+ "control_shuffled": {
+  "mean": -0.0018222367275892081,
+  "ci95": [
+   -0.006037859007832897,
+   0.0020812935161009538
+  ]
+ },
+ "verdict": "opposite",
+ "margin": 0.01,
+ "mechanism_exact_share": {
+  "early": 0.7537342148529051,
+  "late": 0.7305786384081726,
+  "early_near_pairs": 28587,
+  "late_near_pairs": 26234
+ },
+ "seconds": 50.4
+}

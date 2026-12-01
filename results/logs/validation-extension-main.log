@@ -1,0 +1,52 @@
+{
+ "passed": true,
+ "corruption_tests": [
+  {
+   "name": "reorder: reverse query order in one session",
+   "rejected": true
+  },
+  {
+   "name": "score change: primary mean +0.01 pp",
+   "rejected": true
+  },
+  {
+   "name": "count change: late near pairs +1",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop one session",
+   "rejected": true
+  },
+  {
+   "name": "membership change: swap a session for a bucket-39 one",
+   "rejected": true
+  },
+  {
+   "name": "label flip: verdict opposite -> supported",
+   "rejected": true
+  },
+  {
+   "name": "interval sign flip",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": -0.03199793298520453,
+  "ci95": [
+   -0.03702982212793734,
+   -0.026830056026979986
+  ],
+  "control_mean": -0.0018222367275892081,
+  "control_ci95": [
+   -0.006037859007832897,
+   0.0020812935161009538
+  ],
+  "sessions": 24512,
+  "discordant_sessions": 13104,
+  "early_near_pairs": 28587,
+  "late_near_pairs": 26234,
+  "early_exact_share": 0.7537342148529051,
+  "late_exact_share": 0.7305786384081726,
+  "verdict": "opposite"
+ }
+}

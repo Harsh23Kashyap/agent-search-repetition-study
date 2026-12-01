@@ -1,0 +1,9 @@
+# Structural numbers: citation identifiers, license version and the registered similarity threshold.
+# arXiv id 2601.17617v3 and the SIGIR year
+2601
+17617
+2026
+# CC BY 4.0 license version
+4.0
+# Jaccard threshold 0.8 written as a percentage in the case reader help text
+80

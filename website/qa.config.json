@@ -1,0 +1,70 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "study-075-prefs"
+ ],
+ "steps": [
+  {
+   "name": "choose a session with more near-duplicates late",
+   "actions": [
+    {
+     "click": "[data-session='3ca3ad58fe0d6e13']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#compare",
+      "2 of 3 near-duplicates"
+     ]
+    },
+    {
+     "count": [
+      "#ribbon .q-row",
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open the extension section",
+   "actions": [
+    {
+     "click": "details:nth-of-type(3) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#chart svg"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 8,
+ "colorSchemes": [
+  "dark"
+ ]
+}

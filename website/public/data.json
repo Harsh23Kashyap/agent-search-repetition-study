@@ -1,0 +1,673 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "In 24,512 sessions of length 10, 38.87% of early adjacent query pairs (28,587 of 73,536) were near-duplicates, against 35.67% of late pairs (26,234 of 73,536).",
+   "display_values": [
+    "24,512",
+    "10",
+    "38.87%",
+    "28,587",
+    "73,536",
+    "35.67%",
+    "26,234"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The mean late minus early difference is -3.20 pp, with a 95% session bootstrap interval of -3.70 to -2.68 pp.",
+   "display_values": [
+    "-3.20",
+    "95%",
+    "-3.70",
+    "-2.68"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The registered hypothesis that repetition rises late in a session is not supported; the registered verdict rule returns opposite.",
+   "display_values": []
+  },
+  {
+   "id": "C4",
+   "text": "With each session's queries shuffled, the mean difference is -0.18 pp, interval -0.60 to +0.21 pp, which contains 0.",
+   "display_values": [
+    "-0.18",
+    "-0.60",
+    "+0.21",
+    "0"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The interval half width is 0.510 pp against a registered floor of 0.5 pp, so the result is inconclusive on precision.",
+   "display_values": [
+    "0.510",
+    "0.5"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "13,104 of 24,512 sessions (53.46%) had a nonzero difference.",
+   "display_values": [
+    "13,104",
+    "24,512",
+    "53.46%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Among near-duplicate pairs, the exact-repeat share was 75.37% early and 73.06% late, lower late, against the retry mechanism.",
+   "display_values": [
+    "75.37%",
+    "73.06%"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The released file has 14,343,494 requests and 3,988,662 sessions, within 1% of the paper's 14.44M and 3.97M; 47.79% of sessions hold one query, against 47.77% in the paper.",
+   "display_values": [
+    "14,343,494",
+    "3,988,662",
+    "1%",
+    "14.44M",
+    "3.97M",
+    "47.79%",
+    "47.77%"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Within-session intervals of 0 to 10 s were 60.64% against the paper's 56.12%, intervals under 60 s 90.28% against 89.21%, and sessions varying K 0.67% against 1.35%; these are recorded as release drift.",
+   "display_values": [
+    "0",
+    "10",
+    "60.64%",
+    "56.12%",
+    "60",
+    "90.28%",
+    "89.21%",
+    "0.67%",
+    "1.35%"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A separately written validator recomputed every reported value from the raw file, passed 24 of 24 checks and rejected 7 of 7 corrupted results.",
+   "display_values": [
+    "24",
+    "7"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A clean rerun into a new directory matched the first run on 14 of 14 compared fields, with 0 differences.",
+   "display_values": [
+    "14",
+    "0"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The paper's rising Repetition share by step (42.68% by step 9 for Declarative sessions) pools sessions of different lengths and uses LLM labels; this study holds length at 10 and uses one lexical measure, so the two answer different questions.",
+   "display_values": [
+    "42.68%",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The development slice, bucket 0 with 633 length-10 sessions excluded from the cohort, showed -4.845 pp before the seal; the hypothesis was not changed after that.",
+   "display_values": [
+    "0",
+    "633",
+    "10",
+    "-4.845"
+   ]
+  }
+ ],
+ "chart": {
+  "primary": {
+   "mean_pp": -3.2,
+   "lo_pp": -3.7,
+   "hi_pp": -2.68,
+   "claim": "C2"
+  },
+  "control": {
+   "mean_pp": -0.18,
+   "lo_pp": -0.6,
+   "hi_pp": 0.21,
+   "claim": "C4"
+  }
+ },
+ "examples_source": "cx-cmu/deepresearchgym-agentic-search-logs@185a4bfff3532b9f98b2578ba4534f50a37ae17f (CC BY 4.0)",
+ "examples_rule": "first sessions in file order with session_len 10, exactly 10 rows, hash bucket 1 to 38",
+ "examples": [
+  {
+   "session_id": "4ed55281c1ca7407",
+   "queries": [
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won season 5 of the Bigg Boss series?",
+    "Who won Bigg Boss season 5?",
+    "In which production company was Bigg Boss season 5 produced?",
+    "Who won Big Boss Season 5 in Rotuman language?",
+    "Who won the Big Boss Season 5 in Tamil language?",
+    "Who won the Big Boss season 5 in India?",
+    "Who is the Big Boss Winner in Season 5 in the Rotuman language?",
+    "Who won Big Boss Season 5 in Tamil language?"
+   ],
+   "seconds": [
+    0,
+    2,
+    5,
+    32,
+    65,
+    164,
+    169,
+    185,
+    221,
+    285
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.3333,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.2667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.7273,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.7273,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    }
+   ],
+   "early_near": 2,
+   "late_near": 0,
+   "d_pp": -66.67,
+   "group": "fewer late"
+  },
+  {
+   "session_id": "ac813431bc92f339",
+   "queries": [
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birth county",
+    "Sherry Mangan birthplace",
+    "Sherry Mangan birthplace"
+   ],
+   "seconds": [
+    0,
+    1,
+    4,
+    4,
+    111,
+    121,
+    127,
+    128,
+    132,
+    133
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.4,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    }
+   ],
+   "early_near": 3,
+   "late_near": 1,
+   "d_pp": -66.67,
+   "group": "fewer late"
+  },
+  {
+   "session_id": "2d3226176dae239e",
+   "queries": [
+    "president of the United States in 1846",
+    "president in 1846",
+    "president in 1846",
+    "president 1846",
+    "president of the United States in 1846",
+    "president 1846",
+    "president of the United States in 1846",
+    "president of the United States in 1846",
+    "president of the united states 1846",
+    "president of the United States in 1846"
+   ],
+   "seconds": [
+    0,
+    10,
+    24,
+    24,
+    25,
+    25,
+    27,
+    27,
+    48,
+    49
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 0.4286,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.2857,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.8571,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.8571,
+     "near": true,
+     "exact": false
+    }
+   ],
+   "early_near": 1,
+   "late_near": 3,
+   "d_pp": 66.67,
+   "group": "more late"
+  },
+  {
+   "session_id": "3ca3ad58fe0d6e13",
+   "queries": [
+    "team of Sid Smith in NFL",
+    "Sid Smith NFL team",
+    "Sid Smith NFL player profile",
+    "Sid Smith NFL player history",
+    "Sid Smith NFL player history",
+    "Abraham Smith football team city",
+    "Abraham Smith baseball team",
+    "Abraham Smith baseball team city",
+    "Abraham Smith baseball team city",
+    "Abraham Smith football team"
+   ],
+   "seconds": [
+    0,
+    2,
+    4,
+    4,
+    51,
+    102,
+    107,
+    109,
+    121,
+    125
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.6667,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.1111,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.8,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 9,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    }
+   ],
+   "early_near": 0,
+   "late_near": 2,
+   "d_pp": 66.67,
+   "group": "more late"
+  },
+  {
+   "session_id": "ff9e8855050d6831",
+   "queries": [
+    "era of large growth in members for Presbyterian Church in United States",
+    "era of large growth in members for Presbyterian Church in United States",
+    "era of large growth in members for The Presbyterian Church in a specific country",
+    "Second Great Awakening Presbyterian Church growth period",
+    "era of large growth in members for The Presbyterian Church in the United States",
+    "era of large growth in Presbyterian Church membership",
+    "era of large growth in members for The Presbyterian Church in a specific country",
+    "era of large growth in presbyterian church membership",
+    "era of large growth in members for Presbyterian Church in the United States",
+    "era of large growth in members for The Presbyterian Church in United States"
+   ],
+   "seconds": [
+    0,
+    5,
+    10,
+    16,
+    17,
+    23,
+    28,
+    36,
+    54,
+    66
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 2,
+     "jaccard": 0.6,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 3,
+     "jaccard": 0.1765,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 4,
+     "jaccard": 0.1875,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 0.5,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 8,
+     "jaccard": 0.5385,
+     "near": false,
+     "exact": false
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    }
+   ],
+   "early_near": 1,
+   "late_near": 1,
+   "d_pp": 0.0,
+   "group": "equal"
+  },
+  {
+   "session_id": "475b868f5b36a052",
+   "queries": [
+    "county of Enterprise Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise, Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin",
+    "county of Enterprise Wisconsin"
+   ],
+   "seconds": [
+    0,
+    1,
+    6,
+    8,
+    10,
+    14,
+    14,
+    15,
+    17,
+    19
+   ],
+   "pairs": [
+    {
+     "pair": 1,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 2,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 3,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 4,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 5,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 6,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": false
+    },
+    {
+     "pair": 7,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 8,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    },
+    {
+     "pair": 9,
+     "jaccard": 1.0,
+     "near": true,
+     "exact": true
+    }
+   ],
+   "early_near": 3,
+   "late_near": 3,
+   "d_pp": 0.0,
+   "group": "equal"
+  }
+ ],
+ "data_sha256": "2311c72d613d5a62925809fd5c51c367213ffb170fdc9d8fedb8401d356716d0"
+}
