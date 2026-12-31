@@ -94,3 +94,5 @@ footer { border-top: 1px solid var(--hair); margin-top: 32px; padding-top: 16px;
 #error { padding: 24px 0; }
 
 @media print { .controls, #export, .skip { display: none; } details > * { display: block; } }
+
+h1, #data-hash { overflow-wrap: anywhere; }

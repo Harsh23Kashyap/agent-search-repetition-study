@@ -7,8 +7,6 @@
   <meta name="color-scheme" content="light dark">
   <title>Does query repetition build up inside agent search sessions?</title>
   <meta name="description" content="An independent check of Agentic Search in the Wild on its released search logs, with one added question about repetition late in a session.">
-  <script type="module" crossorigin src="/agent-search-repetition-study/assets/main-Cwt2Obo3.js"></script>
-  <link rel="stylesheet" crossorigin href="/agent-search-repetition-study/assets/main-yND7dM1D.css">
 <style id="study-focus-visibility">
 @layer study-focus-visibility {
   :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible {
@@ -18,6 +16,8 @@
   }
 }
 </style>
+  <script type="module" crossorigin src="/agent-search-repetition-study/assets/main-DV-MPBmM.js"></script>
+  <link rel="stylesheet" crossorigin href="/agent-search-repetition-study/assets/main-PoVSsImh.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +33,7 @@
     <div id="app" hidden>
       <section class="lead" aria-labelledby="q">
         <div class="lead-text">
-          <h1 id="q">Does query repetition build up inside agent search sessions?</h1>
+          <h1 id="q">Do search agents repeat more queries as a session goes on?</h1>
           <h2 class="h-small">What the paper showed</h2>
           <p>Agentic Search in the Wild studies millions of search requests that AI agents sent to a public search API, released as an open log. Among its results, the share of steps that an LLM labels as Repetition rises with the step index when sessions of all lengths are pooled: <span data-claim-value="C12:0"></span> by step <span data-claim-value="C12:1"></span> for Declarative sessions.</p>
           <h2 class="h-small">In our setup: sessions of exactly ten queries, word overlap only</h2>
