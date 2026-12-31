@@ -1,5 +1,7 @@
 # Query repetition inside agent search sessions
 
+[Study website](https://harsh23kashyap.github.io/agent-search-repetition-study/)
+
 An independent study of the released DeepResearchGym agent search logs from the paper Agentic Search in the Wild (arXiv 2601.17617v3, SIGIR 2026). It reproduces the paper's log statistics from the released file, then tests one new question with a protocol sealed before the run.
 
 ## Question
